@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unerlaubte Mods – LYTM SMP</title>
+  <style>
+    :root { --bg: #0c0a18; --panel: rgba(20, 17, 38, 0.86); --gold: #facc15; --purple: #9333ea; --turquoise: #2dd4bf; --text: #f8fafc; --muted: #cbd5e1; --border: rgba(250, 204, 21, 0.35); }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--text); background-color: var(--bg); line-height: 1.6; position: relative; overflow-x: hidden; }
+    .mc-bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -2; pointer-events: none; }
+    .mc-tint { position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(circle at 15% 15%, rgba(147, 51, 234, 0.38), transparent 45%), radial-gradient(circle at 85% 20%, rgba(45, 212, 191, 0.32), transparent 45%), linear-gradient(135deg, rgba(27, 16, 56, 0.58) 0%, rgba(13, 22, 41, 0.52) 52%, rgba(12, 44, 51, 0.62) 100%); }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; padding: 0.75rem 1rem; background: var(--panel); border: 2px solid var(--border); box-shadow: 0 6px 0 rgba(0, 0, 0, 0.45); }
+    .logo { display: flex; align-items: center; gap: 0.7rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--gold); text-decoration: none; }
+    nav a { color: var(--text); text-decoration: none; margin-left: 1.15rem; font-weight: 600; font-size: 0.95rem; }
+    nav a:hover { color: var(--turquoise); }
+    .hero { margin-top: 2rem; padding: 2.25rem 1.75rem; background: var(--panel); border: 2px solid var(--gold); box-shadow: 0 10px 0 rgba(0, 0, 0, 0.5); }
+    h1 { margin: 0 0 0.65rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.12; text-transform: uppercase; letter-spacing: 0.02em; background: linear-gradient(90deg, var(--gold), #fde68a, var(--turquoise)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .lead { margin: 0; max-width: 60ch; color: var(--muted); font-size: 1.05rem; }
+    .mods-open { margin-top: 1.75rem; padding: 0 0.25rem; text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85); }
+    .mods-open h2 { margin: 0 0 0.65rem; font-size: 1.35rem; color: var(--gold); letter-spacing: 0.02em; }
+    .mods-open ul { list-style: none; margin: 0; padding: 0; color: var(--text); font-size: 1.05rem; }
+    .mods-open li { margin-bottom: 0.55rem; }
+    footer { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <svg class="mc-bg" viewBox="0 0 64 36" preserveAspectRatio="xMidYMax slice" shape-rendering="crispEdges" aria-hidden="true">
+    <rect width="64" height="36" fill="#101226"/>
+    <rect x="6" y="4" width="1" height="1" fill="#fde68a"/><rect x="17" y="3" width="1" height="1" fill="#f8fafc"/><rect x="25" y="7" width="1" height="1" fill="#c084fc"/><rect x="33" y="4" width="1" height="1" fill="#5eead4"/><rect x="43" y="3" width="1" height="1" fill="#f8fafc"/><rect x="57" y="6" width="1" height="1" fill="#fde68a"/>
+    <rect x="50" y="3" width="4" height="4" fill="#fef08a"/><rect x="51" y="4" width="2" height="2" fill="#facc15"/>
+    <rect x="12" y="8" width="6" height="1" fill="#312e81"/><rect x="13" y="7" width="4" height="1" fill="#4338ca"/><rect x="36" y="9" width="7" height="1" fill="#134e4a"/>
+    <path d="M0 23h7v-2h7v-2h8v3h9v-4h10v3h9v-2h14v17H0z" fill="#1e223d"/>
+    <rect x="9" y="18" width="1" height="8" fill="#5c3a21"/><rect x="7" y="14" width="5" height="4" fill="#166534"/><rect x="8" y="13" width="3" height="1" fill="#22c55e"/>
+    <rect x="49" y="17" width="1" height="9" fill="#5c3a21"/><rect x="47" y="13" width="5" height="4" fill="#15803d"/><rect x="48" y="12" width="3" height="1" fill="#2dd4bf"/>
+    <rect x="0" y="26" width="64" height="2" fill="#22c55e"/><rect x="0" y="28" width="64" height="3" fill="#6b4423"/><rect x="0" y="31" width="64" height="5" fill="#334155"/>
+    <rect x="8" y="32" width="2" height="1" fill="#facc15"/><rect x="21" y="34" width="2" height="1" fill="#2dd4bf"/><rect x="34" y="32" width="2" height="1" fill="#a855f7"/><rect x="46" y="33" width="2" height="1" fill="#facc15"/><rect x="56" y="32" width="2" height="1" fill="#2dd4bf"/>
+  </svg>
+  <div class="mc-tint" aria-hidden="true"></div>
+  <div class="wrap">
+    <header>
+      <a class="logo" href="index.html">
+        <svg width="26" height="26" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true">
+          <rect width="8" height="8" fill="#1e1b4b"/><rect x="1" y="1" width="6" height="6" fill="#9333ea"/><rect x="2" y="2" width="4" height="4" fill="#2dd4bf"/><rect x="3" y="3" width="2" height="2" fill="#facc15"/>
+        </svg>
+        <span>LYTM SMP</span>
+      </a>
+      <nav>
+        <a href="index.html">Startseite</a>
+        <a href="regeln.html">Regeln</a>
+        <a href="mods.html">Unerlaubte Mods</a>
+        <a href="team.html">Euer Team</a>
+        <a href="index.html#discord">Discord</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>Unerlaubte Mods</h1>
+        <p class="lead">Alle verbotenen Modifikationen für den LYTM SMP Minecraft-Server.</p>
+      </section>
+      <section class="mods-open">
+        <h2>Unerlaubte Mods:</h2>
+        <ul>
+          <li>Hier Mod hinschreiben</li>
+          <li>Hier Mod hinschreiben</li>
+          <li>Hier Mod hinschreiben</li>
+        </ul>
+      </section>
+    </main>
+    <footer>© 2026 LYTM SMP · Direkt aus dem eigenen Heimnetz</footer>
+  </div>
+</body>
+</html>
